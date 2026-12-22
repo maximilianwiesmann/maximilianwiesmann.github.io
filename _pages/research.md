@@ -17,6 +17,7 @@ author_profile: true
 
 Published
 ======
+* [*Asymptotic number of edge-colored regular graphs*](https://doi.org/10.37236/15180). Joint with Michael Borinsky and Chiara Meroni. [arXiv:2601.18994](https://arxiv.org/abs/2601.18994). The Electronic Journal of Combinatorics, 33(4) P4.54 (2026).
 * [*The Likelihood Correspondence*](https://doi.org/10.1007/s10208-026-09755-9). Joint with Thomas Kahle, Hal Schenck and Bernd Sturmfels. [arXiv:2503.02536](https://arxiv.org/abs/2503.02536). Foundations of Computational Mathematics (2026).
 * [*Squared Linear Models*](https://doi.org/10.1137/25M1763998). Joint with Hannah Friedman and Bernd Sturmfels. [arXiv:2505.19351](https://arxiv.org/abs/2505.19351). SIAM Journal on Applied Algebra and Geometry, 10(2) 153-173 (2026).
 * [*Arrangements and Likelihood*](https://doi.org/10.1007/s10013-026-00790-1). Joint with Thomas Kahle, Lukas Kühne, Leonie Mühlherr and Bernd Sturmfels. [arXiv:2411.09508](https://arxiv.org/abs/2411.09508). Vietnam Journal of Mathematics, Memorial Volume for Andreas Dress (2026).
@@ -29,8 +30,8 @@ Published
 
 Preprints
 ======
+* *Single-path-tracking for Bregman estimation in linear entropic covariance models* (2026). Joint with Joseph Leach. [arXiv:2612.35429](https://arxiv.org/abs/2612.35429)
 * *An edge-bicolored graph approach to the Ising model on random regular graphs* (2026). Joint with Michael Borinsky and Shiyue Ren. [arXiv:2607.07867](https://arxiv.org/abs/2607.07867)
-* *Asymptotic number of edge-colored regular graphs* (2026). Joint with Michael Borinsky and Chiara Meroni. [arXiv:2601.18994](https://arxiv.org/abs/2601.18994)
 * *Lee-Yang phenomena in edge-coloured graph counting* (2026). [arXiv:2601.02525](https://arxiv.org/abs/2601.02525) 
 [Related extended abstract](https://doi.org/10.4230/LIPIcs.AofA.2026.31) in 37th International Conference on Probabilistic, Combinatorial and Asymptotic Methods for the Analysis of Algorithms (AofA 2026), LIPIcs, Volume 381, 31:1--31:17, 2026
 * *The Maximum Likelihood Degree of Toric Models is Monotonic* (2025). Joint with Carlos Améndola and Janike Oldekop. [arXiv:2507.02719](https://arxiv.org/abs/2507.02719)
