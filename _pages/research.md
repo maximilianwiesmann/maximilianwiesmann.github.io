@@ -30,6 +30,7 @@ Published
 
 Preprints
 ======
+* *GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport* (2026). Joint with Heather Harrington, Asgar Jamneshan, Leyi Jiang, Martin Keller-Ressel and Kelly Maggs. [arXiv:2612.46729](https://arxiv.org/abs/2612.46729)
 * *Single-path-tracking for Bregman estimation in linear entropic covariance models* (2026). Joint with Joseph Leach. [arXiv:2612.35429](https://arxiv.org/abs/2612.35429)
 * *An edge-bicolored graph approach to the Ising model on random regular graphs* (2026). Joint with Michael Borinsky and Shiyue Ren. [arXiv:2607.07867](https://arxiv.org/abs/2607.07867)
 * *Lee-Yang phenomena in edge-coloured graph counting* (2026). [arXiv:2601.02525](https://arxiv.org/abs/2601.02525) 
