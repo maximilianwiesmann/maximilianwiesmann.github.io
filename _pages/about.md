@@ -12,7 +12,12 @@ My name is Maximilian Wiesmann. I am a mathematician working as an ELBE postdoct
 
 Previously, I was a PhD student in the Nonlinear Algebra group at the Max-Planck-Institute for Mathematics in the Sciences in Leipzig, Germany. My supervisors were [Eliana Duarte](https://emduart2.github.io){:target="_blank"} and [Bernd Sturmfels](https://math.berkeley.edu/~bernd/){:target="_blank"}.
 
-My research interests are in applied and computational algebraic geometry, optimisation and combinatorics. This includes toric geometry, [algebraic statistics](https://www.algebraicstatistics.org){:target="_blank"} and analytic combinatorics with a view towards statistical physics.
+<!-- My research interests are in applied and computational algebraic geometry, optimisation and combinatorics. This includes toric geometry, [algebraic statistics](https://www.algebraicstatistics.org){:target="_blank"} and analytic combinatorics with a view towards statistical physics. -->
+
+My research interests fall roughly into three categories:
+* applied and computational algebraic geometry, in particular algebraic statistics: I am studying properties (e.g. saddle points) of the log-likelihood function on various algebraically defined statistical models such as toric varieties (a.k.a. log-affine models)
+* analytic combinatorics: inspired by 0-dimensional quantum field theories, I am studying the asymptotic number of graphs with applications to statistical physics (e.g.\ phase transitions or partition function zeros)
+* geometry in optimisation and inference, e.g. optimal transport for inferring cell trajectories, or a path-tracking algorithm to compute Bregman estimates
 
 During September and October 2023 I have been a visiting student at the [Institute for Mathematical and Statistical Innovation](https://www.imsi.institute/activities/algebraic-statistics-and-our-changing-world/){:target="_blank"} at the University of Chicago.
 
